@@ -1,8 +1,8 @@
-# Simulasi CAT CASN 2026 — SKD (v4.3)
+# Simulasi CAT CASN 2026 — SKD (v4.4)
 
 Repositori ini meng-host aplikasi web simulasi CAT SKD 2026 yang ramah perangkat seluler dan dapat digunakan secara offline melalui GitHub Pages ([https://ariqmuthohhar.github.io/cat-casn-2026/](https://ariqmuthohhar.github.io/cat-casn-2026/)).
 
-**v4.3 (694 Soal: 182 TWK, 366 TIU, 146 TKP)** · SKD CPNS by ARIQ MUTHOHHAR
+**v4.4 (762 Soal: 186 TWK, 430 TIU, 146 TKP)** · SKD CPNS by ARIQ MUTHOHHAR
 
 - **Try Out CAT SKD (110 soal · 100 menit · 30 TWK + 35 TIU + 45 TKP · PG 65/80/166)** — simulasi penuh di Beranda, dengan penjelasan sebelum mulai, pemilihan soal campur anti-monoton, timer hitung mundur, Daftar Nomor 1–110, evaluasi lulus/tidak lulus PG resmi 2026, dan pembahasan
 - Diagnostik Acak Proporsional (8 TWK + 10 TIU + 12 TKP, opsi Baseline #1)
@@ -10,6 +10,7 @@ Repositori ini meng-host aplikasi web simulasi CAT SKD 2026 yang ramah perangkat
 - Speed Drill
 - Normalisasi UUD 1945
 - Soal Figural/Matriks/Analogi Gambar dengan SVG inline
+- Baru di v4.4: Batch B11, 68 soal asli baru: 15 estimasi "bilangan paling mendekati", 12 pasangan perkalian/pembagian yang hasilnya sama (termasuk soal cerita dan angka 4 digit), 9 perbandingan tiga nilai P, Q, R (pecahan campuran), 13 negasi/ingkaran dan pernyataan setara (gaya silogisme), 8 deret suku jauh (rumus nilai = beda × nomor suku + tambahan), 7 analogi gambar garis kusut (cermin + putar 90°, SVG inline), dan 4 TWK butir sila ke-3. Pembahasan memakai satu cara dan mengecek opsi urut dari A. Semua kunci dicek skrip (scripts/build_b11.py). 694 soal lama tidak berubah.
 - Baru di v4.3: Batch B10, 40 soal asli baru untuk mengisi celah kisi-kisi KepmenPANRB 674/2026: 10 analogi gambar dan 10 serial gambar (TIU Figural, SVG inline), 10 perbandingan kuantitatif tiga data X, Y, Z (TIU Numerik), dan 10 bela negara (TWK, berdasar UUD 1945 Pasal 27 ayat (3) dan Pasal 30, UU 3/2002, UU 23/2019). Bank menjadi 694 soal. Soal lama tidak berubah.
 - Baru di v4.3: skor per topik di halaman hasil (dengan tombol "Latih topik ini"), filter topik dan "Latih topik lemah" di Latihan, serta grafik tren skor Try Out di Riwayat.
 - Baru di v4.3: pembahasan 146 soal TKP dan 172 soal TWK ditulis ulang dengan format sederhana. TKP: “Kuncinya:” + satu prinsip, lalu tiap opsi “A (skor 5): alasan” urut skor 5 ke 1, lalu Trik cepat. TWK: “Kuncinya:” + fakta/aturan, langkah bernomor pendek, “Pengecoh X:”, lalu “Jawaban: X”. Pasal dan UU hanya yang sudah ada di teks sebelumnya. Soal, opsi, kunci, dan skor tidak berubah
