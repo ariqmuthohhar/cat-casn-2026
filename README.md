@@ -1,8 +1,8 @@
-# Simulasi CAT CASN 2026 — SKD (v4.9)
+# Simulasi CAT CASN 2026 — SKD (v4.10)
 
 Repositori ini meng-host aplikasi web simulasi CAT SKD 2026 yang ramah perangkat seluler dan dapat digunakan secara offline melalui GitHub Pages ([https://ariqmuthohhar.github.io/cat-casn-2026/](https://ariqmuthohhar.github.io/cat-casn-2026/)).
 
-**v4.9 (1.010 Soal: 256 TWK, 548 TIU, 206 TKP)** · SKD CPNS by ARIQ MUTHOHHAR
+**v4.10 (1.010 Soal: 256 TWK, 548 TIU, 206 TKP)** · SKD CPNS by ARIQ MUTHOHHAR
 
 - **Try Out CAT SKD (110 soal · 100 menit · 30 TWK + 35 TIU + 45 TKP · PG 65/80/166)** — simulasi penuh di Beranda, dengan penjelasan sebelum mulai, pemilihan soal campur anti-monoton, timer hitung mundur, Daftar Nomor 1–110, evaluasi lulus/tidak lulus PG resmi 2026, dan pembahasan
 - Diagnostik Acak Proporsional (8 TWK + 10 TIU + 12 TKP, opsi Baseline #1)
@@ -10,6 +10,7 @@ Repositori ini meng-host aplikasi web simulasi CAT SKD 2026 yang ramah perangkat
 - Speed Drill
 - Normalisasi UUD 1945
 - Soal Figural/Matriks/Analogi Gambar dengan SVG inline
+- Baru di v4.10: dua perubahan tampilan dari masukan pengguna. (1) Di halaman Hasil & Pembahasan, bagian “Review pembahasan” sekarang tampil di atas “Skor per topik”, supaya salahnya di mana dan penjelasannya bisa dibaca dulu, baru rekap skor per topik. Berlaku untuk semua mode (Try Out, Diagnostik, Latihan, Speed Drill, Latihan Topik, dll.). Filter review (Semua / Salah / Ragu-ragu / Lambat, dan TWK / TIU / TKP di Try Out) serta tombol “Latih topik ini” tetap sama. (2) Di Beranda, kartu “Panduan” dipindah ke paling atas (di atas banner sesi belum selesai, Silabus 56 hari, dan bagian lainnya), supaya teman yang baru pertama kali mencoba web ini langsung melihat cara pakainya. Isi dan tampilan kartu Panduan tidak diubah. Jumlah soal tetap 1.010 (256 TWK, 548 TIU, 206 TKP); soal, opsi, kunci, dan pembahasan tidak berubah.
 - Baru di v4.9: Batch B17, 12 soal asli TIU Silogisme (5 soal jebakan "Tidak dapat ditarik kesimpulan yang pasti" + 7 variasi penarikan kesimpulan sah: kontraposisi, rantai 3 kalimat, semua + sebagian sah, sebagian + semua sah, semua + tidak ada, semua + sebagian bukan, dan pilihan "atau" + ingkaran). Total bank menjadi 1.010 soal (topik Silogisme 45 soal). Pembahasan memakai bahasa sehari-hari dan mengecek opsi urut dari A sampai E.
 - Baru di v4.8: Batch B16, 15 soal asli TWK Bela Negara bergaya skenario aksi sehari-hari sesuai KepmenPANRB 674/2026 (hoaks bencana, penipuan siber/OTP, ketahanan pangan, sampah ilegal, simbol negara, ketahanan energi, keamanan data, hutan lindung, produk UMKM, kepatuhan pajak, anti-provokasi, kesiapsiagaan bencana, peran tenaga kesehatan, cagar budaya, dan relawan layanan daring). Total bank menjadi 998 soal (topik Bela Negara 42 soal).
 - Baru di v4.7: Batch B14 (5 soal TIU Perbandingan Kuantitatif tiga variabel P, Q, R beda satuan) dan Batch B15 (60 soal asli TKP baru, 10 per submateri Pelayanan Publik, Jejaring Kerja, Sosial Budaya, Adaptasi TIK, Profesionalisme, dan Anti Radikalisme, lengkap dengan pembeda skor 5 vs skor 4). Total bank menjadi 983 soal.
